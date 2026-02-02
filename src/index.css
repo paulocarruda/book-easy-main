@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AgendaFácil - Sistema de Agendamentos Online
+   Design System: Clean, Modern, Professional Green Theme
+   All colors in HSL format
+*/
+
+@layer base {
+  :root {
+    /* Background & Foreground */
+    --background: 0 0% 98%;
+    --foreground: 220 20% 10%;
+
+    /* Cards & Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+
+    /* Popovers & Dropdowns */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+
+    /* Primary: Professional Green */
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Soft Gray */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 20% 20%;
+
+    /* Muted: Light Gray */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 10% 46%;
+
+    /* Accent: Light Green */
+    --accent: 142 60% 95%;
+    --accent-foreground: 142 76% 26%;
+
+    /* Destructive: Red for errors/delete */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & Inputs */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 142 76% 36%;
+
+    /* Border Radius */
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 20% 20%;
+    --sidebar-primary: 142 76% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 60% 95%;
+    --sidebar-accent-foreground: 142 76% 26%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 142 76% 36%;
+
+    /* Custom tokens for the app */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+  }
+
+  .dark {
+    /* Background & Foreground */
+    --background: 220 20% 10%;
+    --foreground: 0 0% 98%;
+
+    /* Cards & Surfaces */
+    --card: 220 20% 14%;
+    --card-foreground: 0 0% 98%;
+
+    /* Popovers & Dropdowns */
+    --popover: 220 20% 14%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary: Professional Green */
+    --primary: 142 70% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary */
+    --secondary: 220 20% 20%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted */
+    --muted: 220 20% 20%;
+    --muted-foreground: 220 10% 60%;
+
+    /* Accent */
+    --accent: 142 50% 20%;
+    --accent-foreground: 142 70% 70%;
+
+    /* Destructive */
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & Inputs */
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 142 70% 45%;
+
+    /* Sidebar */
+    --sidebar-background: 220 20% 12%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 142 70% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 50% 20%;
+    --sidebar-accent-foreground: 142 70% 70%;
+    --sidebar-border: 220 20% 20%;
+    --sidebar-ring: 142 70% 45%;
+
+    /* Custom tokens */
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
